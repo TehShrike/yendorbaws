@@ -21,9 +21,6 @@
       <img class="brand-logo" src="<bongo:asset src='img/logo.svg' />" alt="{{ $site.title }}" width="44" height="44" />
       <span class="brand-name">{{ $site.title }}</span>
     </a>
-    <nav class="site-nav" aria-label="Site navigation">
-      <a href="{{ $utils.url.path('rss.xml') }}">RSS</a>
-    </nav>
   </header>
 
   {{{ $page.content }}}

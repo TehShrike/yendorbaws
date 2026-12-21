@@ -266,24 +266,6 @@ img {
       line-height: 1;
     }
   }
-
-  & .site-nav {
-    display: flex;
-    align-items: center;
-    gap: var(--pad-small);
-    font-family: var(--font-sans);
-    font-size: var(--size-xsmall);
-    font-weight: 600;
-
-    & a {
-      text-decoration: none;
-      color: var(--c-text-dark);
-
-      &:hover {
-        color: var(--c-primary);
-      }
-    }
-  }
 }
 
 /* Main Content Wrapper */
