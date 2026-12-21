@@ -23,7 +23,7 @@ export default {
     url: siteUrl,
     lang: 'en',
     description: 'Notes, essays, and dispatches.',
-    author: 'Josh Duff',
+    author: 'Yendor Baws',
   },
 
   $utils: {

@@ -9,7 +9,7 @@ Add Markdown files to the top-level [`posts/`](posts/) directory:
 ```markdown
 ---
 title: Post Title
-author: Josh Duff
+author: Yendor Baws
 date: 2026-12-21
 summary: Short summary for the index and RSS feed.
 epigraph: Optional epigraph displayed beneath the title.

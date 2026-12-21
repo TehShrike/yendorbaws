@@ -1,6 +1,6 @@
 ---
 title: Bidding Under Wire
-author: Josh Duff
+author: Mr. Neon
 date: 2026-12-21
 summary: How captured soldiers can turn the bidding, leads, and discards of an ordinary game of Spades into a low-bandwidth covert channel under guard.
 epigraph: "A deck of fifty-two cards is the oldest portable cipher machine a soldier is still allowed to keep in his pocket."
