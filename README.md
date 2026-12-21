@@ -11,9 +11,7 @@ Add Markdown files to the top-level [`posts/`](posts/) directory:
 title: Post Title
 author: Yendor Baws
 date: 2026-12-21
-summary: Short summary for the index and RSS feed.
-epigraph: Optional epigraph displayed beneath the title.
-epigraph_attribution: Optional attribution
+summary: Optional summary/deck displayed on the index page, beneath the post title, and in RSS.
 ---
 
 Your essay here.

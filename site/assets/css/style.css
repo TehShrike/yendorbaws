@@ -449,11 +449,11 @@ main {
   }
 
   & .post-item-summary {
-    font-family: var(--font-serif);
+    font-family: var(--font-serif-display);
     font-size: var(--size-base);
     color: var(--c-text-dark);
     margin-bottom: 0;
-    line-height: 1.5;
+    line-height: 1.45;
   }
 }
 
@@ -525,19 +525,6 @@ main {
 
       & p {
         margin-bottom: 0;
-      }
-
-      & .epigraph-attribution {
-        margin-top: var(--pad-xsmall);
-        font-family: var(--font-sans);
-        font-size: var(--size-xxsmall);
-        font-style: normal;
-        color: var(--c-text-muted);
-        text-align: end;
-
-        &::before {
-          content: "— ";
-        }
       }
     }
 

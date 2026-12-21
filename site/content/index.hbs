@@ -1,6 +1,5 @@
 ---
 title: Yendor Baws
-summary: Notes, essays, and dispatches.
 ---
 {{#var posts = $utils.posts($pages)}}
 <main class="index">
@@ -27,9 +26,8 @@ summary: Notes, essays, and dispatches.
       <h2 class="post-item-title">
         <a href="{{ post.path }}">{{ post.title }}</a>
       </h2>
-      {{#var blurb = post.summary || post.params.epigraph || post.params.deck}}
-      {{#if blurb}}
-      <p class="post-item-summary">{{ blurb }}</p>
+      {{#if post.summary}}
+      <p class="post-item-summary">{{ post.summary }}</p>
       {{/if}}
     </li>
     {{/each}}

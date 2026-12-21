@@ -1,7 +1,5 @@
 {{#var author = $page.params.author || $site.author}}
 {{#var date = $page.params.date}}
-{{#var epigraph = $page.params.epigraph || $page.params.deck}}
-{{#var epigraphAttribution = $page.params.epigraph_attribution}}
 <main class="post essay">
   <header class="opener">
     <h1>{{ $page.title }}</h1>
@@ -16,12 +14,9 @@
   </header>
 
   <section class="content">
-    {{#if epigraph}}
+    {{#if $page.summary}}
     <div class="intro">
-      <p>{{ epigraph }}</p>
-      {{#if epigraphAttribution}}
-      <p class="epigraph-attribution">{{ epigraphAttribution }}</p>
-      {{/if}}
+      <p>{{ $page.summary }}</p>
     </div>
     {{/if}}
 
