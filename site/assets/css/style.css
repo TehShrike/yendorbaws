@@ -1,51 +1,104 @@
-/* Local Fonts (Open Source / OFL — bundled locally, zero third-party requests) */
+/* Local Fonts (Open Source / OFL — static Latin-only subsets, bundled locally) */
+
+@font-face {
+  font-family: "Newsreader";
+  font-style: italic;
+  font-weight: 200;
+  font-display: fallback;
+  src: url("../fonts/newsreader-200-italic.woff2") format("woff2");
+}
 
 @font-face {
   font-family: "Newsreader";
   font-style: normal;
-  font-weight: 200 800;
-  font-display: swap;
-  src: url("../fonts/newsreader-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: fallback;
+  src: url("../fonts/newsreader-400.woff2") format("woff2");
 }
 
 @font-face {
   font-family: "Newsreader";
   font-style: italic;
-  font-weight: 200 800;
-  font-display: swap;
-  src: url("../fonts/newsreader-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-display: fallback;
+  src: url("../fonts/newsreader-400-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Newsreader";
+  font-style: normal;
+  font-weight: 600;
+  font-display: fallback;
+  src: url("../fonts/newsreader-600.woff2") format("woff2");
 }
 
 @font-face {
   font-family: "Source Serif 4";
   font-style: normal;
-  font-weight: 200 900;
-  font-display: swap;
-  src: url("../fonts/source-serif-4-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: fallback;
+  src: url("../fonts/source-serif-4-400.woff2") format("woff2");
 }
 
 @font-face {
   font-family: "Source Serif 4";
   font-style: italic;
-  font-weight: 200 900;
-  font-display: swap;
-  src: url("../fonts/source-serif-4-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-display: fallback;
+  src: url("../fonts/source-serif-4-400-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 700;
+  font-display: fallback;
+  src: url("../fonts/source-serif-4-700.woff2") format("woff2");
 }
 
 @font-face {
   font-family: "DM Sans";
   font-style: normal;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url("../fonts/dm-sans-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: fallback;
+  src: url("../fonts/dm-sans-400.woff2") format("woff2");
 }
 
 @font-face {
   font-family: "DM Sans";
-  font-style: italic;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url("../fonts/dm-sans-italic.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: fallback;
+  src: url("../fonts/dm-sans-700.woff2") format("woff2");
+}
+
+/* Metric-matched system fallbacks to minimize layout shift if a swap occurs */
+
+@font-face {
+  font-family: "Newsreader Fallback";
+  src: local("Georgia");
+  size-adjust: 96.12%;
+  ascent-override: 76.47%;
+  descent-override: 27.57%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Source Serif 4 Fallback";
+  src: local("Georgia");
+  size-adjust: 107.45%;
+  ascent-override: 96.42%;
+  descent-override: 31.18%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "DM Sans Fallback";
+  src: local("Arial");
+  size-adjust: 104.53%;
+  ascent-override: 94.90%;
+  descent-override: 29.66%;
+  line-gap-override: 0%;
 }
 
 /* Design Tokens — Asterisk Magazine typography with classy maroon accent */
@@ -91,9 +144,9 @@
   --maxwidth-text: 750px;
   --margin-left: calc((100vw - var(--maxwidth-text)) * 0.5);
 
-  --font-serif-display: "Newsreader", Georgia, "Times New Roman", serif;
-  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
-  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif-display: "Newsreader", "Newsreader Fallback", Georgia, "Times New Roman", serif;
+  --font-serif: "Source Serif 4", "Source Serif 4 Fallback", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", "DM Sans Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   --transition-default: all 0.2s ease-in-out;
@@ -267,7 +320,7 @@ img {
     & .brand-name {
       font-family: var(--font-serif-display);
       font-size: var(--size-small);
-      font-weight: 500;
+      font-weight: 400;
       letter-spacing: -0.01em;
       line-height: 1;
     }
@@ -293,7 +346,7 @@ main {
 /* Site Footer */
 
 .site-footer {
-  font-weight: 600;
+  font-weight: 700;
   font-family: var(--font-sans);
   font-size: var(--size-xsmall);
   background-color: var(--c-footer-bg);
@@ -672,7 +725,7 @@ main {
 
     & a {
       text-decoration: none;
-      font-weight: 600;
+      font-weight: 700;
     }
   }
 }
