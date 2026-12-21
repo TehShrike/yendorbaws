@@ -1,0 +1,21 @@
+{
+  "name": "yendorbaws",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/bongo.ts dev",
+    "build": "node scripts/bongo.ts build",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@bongo/feed": "^1.3.1",
+    "@bongo/markdown": "^1.3.1",
+    "@types/node": "^24.0.0",
+    "bongo": "npm:@bongo/bongo@^1.3.1",
+    "typescript": "^5.8.0"
+  }
+}

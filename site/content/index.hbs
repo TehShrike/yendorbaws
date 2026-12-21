@@ -1,0 +1,40 @@
+---
+title: Yendor Baws
+summary: Notes, essays, and dispatches.
+---
+{{#var posts = $utils.posts($pages)}}
+<main class="index">
+  <header class="index-header">
+    <h1>{{ $site.title }}</h1>
+    {{#if $site.description}}
+    <p class="index-description">{{ $site.description }}</p>
+    {{/if}}
+  </header>
+
+  {{#if posts.length}}
+  <ol class="post-list">
+    {{#each posts as post}}
+    <li class="post-item">
+      <div class="post-item-meta">
+        <time datetime="{{ $utils.date.format(post.params.date) }}">
+          {{ $utils.date.format(post.params.date, { dateStyle: 'long' }) }}
+        </time>
+        {{#if post.params.author}}
+        <span aria-hidden="true">&middot;</span>
+        <span>{{ post.params.author }}</span>
+        {{/if}}
+      </div>
+      <h2 class="post-item-title">
+        <a href="{{ post.path }}">{{ post.title }}</a>
+      </h2>
+      {{#var blurb = post.summary || post.params.epigraph || post.params.deck}}
+      {{#if blurb}}
+      <p class="post-item-summary">{{ blurb }}</p>
+      {{/if}}
+    </li>
+    {{/each}}
+  </ol>
+  {{#else}}
+  <p>No posts yet.</p>
+  {{/if}}
+</main>

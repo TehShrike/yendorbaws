@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260" role="img" aria-label="Yendor Baws portrait logo">
+  <!-- Bold organic head, broad jaw, and ear contour (slight 3/4 tilt matching Photo 2) -->
+  <path
+    d="M 48 114
+       C 47 137, 51 164, 62 190
+       C 72 213, 89 230, 111 238
+       C 127 244, 149 244, 168 235
+       C 190 225, 206 204, 213 177
+       C 216 165, 217 154, 218 147
+       C 226 144, 231 135, 231 122
+       C 231 109, 226 100, 219 99
+       C 217 99, 215 101, 214 104"
+    fill="none"
+    stroke="#141312"
+    stroke-width="6.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Subtle inner ear contour -->
+  <path
+    d="M 220 110 C 224 115, 224 128, 219 135"
+    fill="none"
+    stroke="#141312"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
+
+  <!-- Hair: Layered low-fidelity flat planes in salt-and-pepper grays (no cartoon outline) -->
+  <!-- Base dark charcoal hair silhouette with organic tousled wisps -->
+  <path
+    d="M 46 121
+       C 40 100, 39 74, 52 53
+       C 61 39, 75 32, 88 28
+       C 87 24, 85 21, 82 18
+       C 94 19, 104 22, 111 24
+       C 112 18, 114 14, 117 11
+       C 125 15, 132 20, 138 24
+       C 143 19, 149 16, 155 15
+       C 157 20, 158 25, 160 29
+       C 178 33, 196 44, 207 62
+       C 216 77, 220 93, 218 107
+       C 213 100, 207 92, 201 83
+       C 190 70, 173 59, 151 56
+       C 146 65, 140 72, 131 76
+       C 136 66, 137 58, 132 54
+       C 108 53, 84 63, 69 81
+       C 58 93, 52 108, 49 124 Z"
+    fill="#5b5954"
+  />
+
+  <!-- Mid-gray tousled hair plane -->
+  <path
+    d="M 50 108
+       C 45 86, 51 60, 69 44
+       C 83 32, 104 26, 125 24
+       C 126 20, 127 18, 129 17
+       C 138 21, 147 26, 155 29
+       C 176 34, 194 46, 205 65
+       C 212 77, 215 90, 214 102
+       C 206 87, 193 71, 174 61
+       C 162 55, 149 52, 139 53
+       C 138 62, 135 68, 130 73
+       C 133 63, 132 55, 126 51
+       C 102 50, 79 61, 64 80
+       C 56 89, 52 98, 50 108 Z"
+    fill="#888680"
+  />
+
+  <!-- Light silver-gray swept hair plane & signature curved forehead lock -->
+  <path
+    d="M 56 93
+       C 55 73, 66 53, 87 42
+       C 106 32, 134 30, 158 37
+       C 178 43, 193 55, 201 71
+       C 189 57, 173 48, 152 46
+       C 145 45, 140 46, 137 49
+       C 138 58, 136 66, 131 72
+       C 132 62, 130 53, 123 48
+       C 100 48, 77 59, 63 77
+       C 59 82, 57 87, 56 93 Z"
+    fill="#bbb9b2"
+  />
+
+  <!-- Bright silver highlight streak sweeping over left temple & crown -->
+  <path
+    d="M 63 77
+       C 72 56, 93 43, 118 40
+       C 129 39, 138 41, 145 45
+       C 135 45, 125 46, 115 48
+       C 94 52, 76 63, 63 77 Z"
+    fill="#dad8d1"
+  />
+  <path
+    d="M 103 33 C 117 26, 136 27, 152 34 C 138 33, 121 32, 103 33 Z"
+    fill="#d2d0c9"
+  />
+
+  <!-- Dark temple & hairline shadow accents -->
+  <path
+    d="M 46 121 C 45 106, 49 90, 58 78 C 53 93, 50 107, 49 124 Z"
+    fill="#3e3c38"
+  />
+  <path
+    d="M 214 105 C 212 91, 206 79, 197 69 C 204 82, 209 94, 211 107 Z"
+    fill="#3e3c38"
+  />
+
+  <!-- Expressive Low Straight-Arched Eyebrows (graphic shapes like reference logo) -->
+  <path
+    d="M 60 113
+       C 73 105, 91 102, 109 105
+       L 111 111
+       C 94 110, 77 112, 62 118 Z"
+    fill="#4a4640"
+  />
+  <path
+    d="M 135 102
+       C 153 97, 174 96, 192 104
+       L 190 110
+       C 173 103, 154 104, 137 108 Z"
+    fill="#4a4640"
+  />
+
+  <!-- Signature Semi-Rimless Rectangular Glasses (clean eyeless negative space like reference logo!) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Delicate lower rimless lens outlines -->
+    <path
+      d="M 59 128 L 62 142 C 65 149, 76 152, 91 150 C 106 148, 114 142, 115 134 L 114 121"
+      stroke="#383532"
+      stroke-width="1.35"
+      stroke-opacity="0.42"
+    />
+    <path
+      d="M 194 114 L 194 128 C 193 136, 184 141, 168 143 C 152 145, 143 141, 140 133 L 138 119"
+      stroke="#383532"
+      stroke-width="1.35"
+      stroke-opacity="0.42"
+    />
+    <!-- Bold dark browline top frame, bridge, and temple arms -->
+    <path
+      d="M 47 131
+         L 58 128
+         C 60 121, 66 118, 84 116
+         C 101 114, 111 116, 114 121
+         C 120 117, 131 116, 137 119
+         C 139 113, 148 109, 166 107
+         C 184 105, 191 107, 194 114
+         L 216 107"
+      stroke="#161412"
+      stroke-width="3.8"
+    />
+    <!-- Side & bridge drops -->
+    <path d="M 59 127 L 61 136" stroke="#161412" stroke-width="2.7" />
+    <path d="M 114 121 L 115 129" stroke="#161412" stroke-width="2.4" />
+    <path d="M 137 119 L 139 127" stroke="#161412" stroke-width="2.4" />
+    <path d="M 194 114 L 194 123" stroke="#161412" stroke-width="2.7" />
+  </g>
+
+  <!-- Stylized Graphic Nose (sturdy warm nose contour directly echoing reference logo) -->
+  <path
+    d="M 123 128
+       C 122 141, 120 152, 118 160
+       C 117 167, 123 173, 132 173
+       C 138 173, 143 171, 147 170
+       C 152 169, 155 166, 153 161
+       C 150 164, 145 166, 139 166
+       C 132 166, 126 164, 125 158
+       C 124 150, 125 139, 125 128 Z"
+    fill="#704a3d"
+    stroke="#161412"
+    stroke-width="1.8"
+    stroke-linejoin="round"
+  />
+
+  <!-- Warm Knowing Closed-Lip Smile (subtle friendly upward curve + cheek creases) -->
+  <path
+    d="M 103 196
+       C 122 200, 145 198, 167 188"
+    fill="none"
+    stroke="#161412"
+    stroke-width="3.9"
+    stroke-linecap="round"
+  />
+  <!-- Subtle warm smile corner dimples & nasolabial crease -->
+  <path
+    d="M 102 192 C 98 197, 98 203, 100 208"
+    fill="none"
+    stroke="#4a4640"
+    stroke-width="2.1"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 164 184 C 170 187, 173 193, 172 199"
+    fill="none"
+    stroke="#4a4640"
+    stroke-width="2.1"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 159 164 C 168 170, 174 178, 177 187"
+    fill="none"
+    stroke="#787169"
+    stroke-width="1.7"
+    stroke-linecap="round"
+  />
+  <!-- Subtle chin shadow -->
+  <path
+    d="M 129 212 C 136 213, 143 212, 149 209"
+    fill="none"
+    stroke="#787169"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg>

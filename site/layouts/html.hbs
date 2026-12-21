@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="{{ $site.lang }}">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{#if $page.title && $page.title !== $site.title}}{{ $page.title }} — {{ $site.title }}{{#else}}{{ $site.title }}{{/if}}</title>
+  {{#var desc = $page.summary || $site.description}}
+  {{#if desc}}
+  <meta name="description" content="{{ desc }}" />
+  {{/if}}
+  <link rel="canonical" href="{{ $page.url }}" />
+  <link rel="icon" type="image/svg+xml" href="<bongo:asset src='img/logo.svg' />" />
+  <feed:link path="{{ $utils.url.path('rss.xml') }}" />
+  <bongo:asset preload src="fonts/newsreader-italic.woff2" />
+  <bongo:asset preload src="fonts/source-serif-4-normal.woff2" />
+  <bongo:style src="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ $utils.url.path('') }}">
+      <img class="brand-logo" src="<bongo:asset src='img/logo.svg' />" alt="{{ $site.title }}" width="44" height="44" />
+      <span class="brand-name">{{ $site.title }}</span>
+    </a>
+    <nav class="site-nav" aria-label="Site navigation">
+      <a href="{{ $utils.url.path('rss.xml') }}">RSS</a>
+    </nav>
+  </header>
+
+  {{{ $page.content }}}
+
+  <footer class="site-footer">
+    <div class="footer-wrapper">
+      <a href="{{ $utils.url.path('') }}">{{ $site.title }}</a>
+      <span class="footer-meta"><a href="{{ $utils.url.path('rss.xml') }}">RSS Feed</a></span>
+    </div>
+  </footer>
+</body>
+</html>

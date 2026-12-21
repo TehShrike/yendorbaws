@@ -1,0 +1,12 @@
+---
+format: rss
+title: Yendor Baws
+description: Notes, essays, and dispatches.
+link: ./
+---
+{{#var posts = $utils.posts($pages)}}
+<feed:channel>
+{{#each posts as post}}
+<feed:item href="{{ post.path }}" title="{{ post.title }}" date="{{ post.params.date }}" summary="{{ post.summary || post.params.epigraph || '' }}" author="{{ post.params.author || $site.author }}" />
+{{/each}}
+</feed:channel>

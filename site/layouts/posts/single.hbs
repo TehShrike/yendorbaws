@@ -1,0 +1,37 @@
+{{#var author = $page.params.author || $site.author}}
+{{#var date = $page.params.date}}
+{{#var epigraph = $page.params.epigraph || $page.params.deck}}
+{{#var epigraphAttribution = $page.params.epigraph_attribution}}
+<main class="post essay">
+  <header class="opener">
+    <h1>{{ $page.title }}</h1>
+    {{#if author}}
+    <p class="authors"><span>{{ author }}</span></p>
+    {{/if}}
+    {{#if date}}
+    <time class="post-date" datetime="{{ $utils.date.format(date) }}">
+      {{ $utils.date.format(date, { dateStyle: 'long' }) }}
+    </time>
+    {{/if}}
+  </header>
+
+  <section class="content">
+    {{#if epigraph}}
+    <div class="intro">
+      <p>{{ epigraph }}</p>
+      {{#if epigraphAttribution}}
+      <p class="epigraph-attribution">{{ epigraphAttribution }}</p>
+      {{/if}}
+    </div>
+    {{/if}}
+
+    <div class="prose">
+      {{{ $page.content }}}
+    </div>
+  </section>
+
+  <footer class="article-footer">
+    <a href="{{ $utils.url.path('') }}">&larr; All posts</a>
+    <a href="{{ $utils.url.path('rss.xml') }}">Subscribe via RSS</a>
+  </footer>
+</main>
