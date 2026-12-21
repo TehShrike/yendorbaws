@@ -11,7 +11,7 @@ epigraph_attribution: Field Notes on Recreational Cryptography
 
 A prison camp runs on boredom, and boredom is the friend of any guard who prefers quiet barracks to clever ones. Hand four prisoners a dog-eared deck of cards, give them a cracked mess table under a single bare bulb, and the watchman at the doorway will lean back against the doorframe and stop listening. To an observer who does not play—or even to one who plays well—Spades looks like nothing more than arithmetic, luck, and quiet arguments about who forgot to count the Queen.
 
-That invisibility is precisely what makes the table useful. Unlike tap code on a radiator pipe or a folded note stuffed inside a laundry seam, a game of Spades leaves no physical artifact when the lights go out. Every legal bid and every legal card played to a trick has an obvious, innocent explanation inside the rules of the game. If you want to pass word across huts—a change in the night watch, a missing wire-cutter, a date moved back by forty-eight hours—the trick is not inventing a secret alphabet. It is hiding your alphabet inside choices you already had to make, practicing an older division of labor (<abbr title="It is the glory of God to conceal things, but the glory of kings is to search things out.">Proverbs 25:2</abbr>) with nothing more than a fifty-two-card deck.
+That invisibility is precisely what makes the table useful. Unlike tap code on a radiator pipe or a folded note stuffed inside a laundry seam, a game of Spades leaves no physical artifact when the lights go out. Every legal bid and every legal card played to a trick has an obvious, innocent explanation inside the rules of the game. If you want to pass word across huts—a change in the night watch, a missing wire-cutter, a date moved back by forty-eight hours—the trick is not inventing a secret alphabet. It is hiding your alphabet inside choices you already had to make, practicing an older division of labor (<bongo:verse reference="Proverbs 25:2" text="It is the glory of God to conceal things, but the glory of kings is to search things out." />) with nothing more than a fifty-two-card deck.
 
 > Every covert channel faces the same dilemma: the more information you pack into a single move, the stranger that move looks to anyone watching the table. The art of table craft is staying inside the envelope of ordinary play.
 > <footer>Notes from Barrack Four</footer>
@@ -46,9 +46,9 @@ Once the auction settles, a single hand of Spades consists of thirteen tricks—
 2. **High-low signaling while following suit.** Borrowed directly from classic whist and bridge defense, playing a higher spot card on the first round of a suit and a lower spot card on the second (say, the `7♣` followed by the `4♣`) is universally recognized by card players as an innocent count signal. At a camp table, a high-low echo on the first non-trump suit led can carry a binary `1`, while playing lowest-first carries `0`.
 3. **Sluffing when void.** The moment a player runs out of the led suit and chooses not to trump, they may legally discard *any* off-suit card in their hand. Two consecutive sluffs encode up to four bits cleanly: red versus black suit for the first bit, even versus odd pip value for the second.
 
-<blockquote class="pull">
-  Never sacrifice a contract just to spell an adjective. If your side gets set twice in a row on bizarre plays, the only person decoding your hand will be the camp commandant.
-</blockquote>
+<bongo:pull_quote>
+Never sacrifice a contract just to spell an adjective. If your side gets set twice in a row on bizarre plays, the only person decoding your hand will be the camp commandant.
+</bongo:pull_quote>
 
 Because every partner already sees the exact same exposed cards on the felt, the channel is automatically self-clocking. Nobody has to cough, tap a knuckle, or glance toward the doorway. Even better, a third prisoner kibitzing over a shoulder—perhaps an orderly passing through from the infirmary—can read the table in silence, memorize a single four-bit sequence across three hands, and walk back to another compound carrying nothing incriminating in his pockets.
 
