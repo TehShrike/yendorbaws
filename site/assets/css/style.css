@@ -222,6 +222,12 @@ a {
   }
 }
 
+abbr[title] {
+  text-decoration: underline dotted var(--c-primary);
+  text-underline-offset: 0.22rem;
+  cursor: help;
+}
+
 img {
   max-width: 100%;
   height: auto;
