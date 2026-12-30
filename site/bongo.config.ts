@@ -15,7 +15,7 @@ const isDev = process.env.NODE_ENV === 'development';
 // Update SITE_URL (or set the SITE_URL repository variable in GitHub Actions) when switching to a custom domain.
 const siteUrl =
   process.env.SITE_URL ||
-  (isDev ? 'http://localhost:3000/' : 'https://tehshrike.github.io/yendorbaws/');
+  (isDev ? 'http://localhost:3000/' : 'https://yendorbaws.com/');
 
 export default {
   $site: {

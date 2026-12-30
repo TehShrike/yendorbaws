@@ -37,7 +37,4 @@ pnpm build
 
 ## Custom domain
 
-Currently configured to deploy to `https://tehshrike.github.io/yendorbaws/`. When ready to move to a custom domain:
-
-1. Update the fallback URL in `site/bongo.config.ts` (or set a `SITE_URL` repository variable in GitHub Actions, e.g. `https://example.com/`).
-2. Configure the custom domain in the repository's GitHub Pages settings.
+Deploys to `https://yendorbaws.com/`. The production URL is the fallback in `site/bongo.config.ts`; a `SITE_URL` repository variable in GitHub Actions overrides it. The domain itself is set in the repository's GitHub Pages settings (no `CNAME` file is needed with Actions-based deploys).
