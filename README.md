@@ -37,4 +37,4 @@ pnpm build
 
 ## Custom domain
 
-Deploys to `https://yendorbaws.com/`. The production URL is the fallback in `site/bongo.config.ts`; a `SITE_URL` repository variable in GitHub Actions overrides it. The domain itself is set in the repository's GitHub Pages settings (no `CNAME` file is needed with Actions-based deploys).
+Deploys to `https://www.yendorbaws.com/`. The production URL is the fallback in `site/bongo.config.ts`; a `SITE_URL` repository variable in GitHub Actions overrides it. The domain itself is set in the repository's GitHub Pages settings (no `CNAME` file is needed with Actions-based deploys).
