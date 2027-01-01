@@ -287,6 +287,10 @@ img {
   display: block;
 }
 
+.prose img {
+  margin-bottom: var(--pad);
+}
+
 /* Site Header */
 
 .site-header {
